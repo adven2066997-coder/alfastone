@@ -1,0 +1,9 @@
+﻿style len 38239
+css elems 25
+block len 70502
+html elems 0
+wrote C:\Users\user\Desktop\CURSOR\└ы№ЇрёЄюєэ\ёрщЄ-graviton-skin\assets\design-ref\hero_full_geom.txt
+
+HEADER block 49605
+
+PRODUCTS 84393

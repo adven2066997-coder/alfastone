@@ -1,0 +1,100 @@
+============================================================
+ID 1754533551002
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754533551002 t396__elem--anim-hidden' data-elem-id='1754533551002' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="448" data-field-width-value="412" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':0,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':5300}]" data-field-filewidth-value="1657" data-field-fileheight-value="1801" data-field-lazyoff-value="y" data-field-widthmode-value="fixed" data-field-heightmode-value="hug" data-field-top-res-360-value="198" data-field-left-res-360-value="60" data-field-height-res-360-value="261" data-field-width-res-360-value="240" data-field-widthmode-res-360-value="fixed" data-animate-sbs-opts-res-360="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-16,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':0,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':5300}]" data-field-top-res-640-value="270" data-field-left-res-640-value="113" data-field-height-res-640-value="448">
+SRC: https://static.tildacdn.com/tild6165-3338-4763-a531-343432633933/4.webp
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+  data-animate-sbs-opts-res-360="[{'
+============================================================
+ID 1754533545859
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754533545859 t396__elem--anim-hidden' data-elem-id='1754533545859' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="448" data-field-width-value="412" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':0,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':4300},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':900,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0}]" data-field-filewidth-value="1657" data-field-fileheight-value="1801" data-field-lazyoff-value="y" data-field-widthmode-value="fixed" data-field-heightmode-value="hug" data-field-top-res-360-value="198" data-field-left-res-360-value="60" data-field-height-res-360-value="261" data-field-width-res-360-value="240" data-field-widthmode-res-360-value="fixed" data-animate-sbs-opts-res-360="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-16,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':0,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':4300},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':900,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':0,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0}]" data-field-top-res-640-value="270" data-field-left-res-640-value="113" data-field-height-res-640-value="448">
+SRC: https://static.tildacdn.com/tild3664-3361-4662-a338-616235303966/3.webp
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+  data-animate-sbs-opts-res-360="[{'
+============================================================
+ID 1754533539903
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754533539903 t396__elem--anim-hidden' data-elem-id='1754533539903' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="448" data-field-width-value="412" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':0,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':3300},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':900,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0}]" data-field-filewidth-value="1657" data-field-fileheight-value="1801" data-field-lazyoff-value="y" data-field-widthmode-value="fixed" data-field-heightmode-value="hug" data-field-top-res-360-value="198" data-field-left-res-360-value="60" data-field-height-res-360-value="261" data-field-width-res-360-value="240" data-field-widthmode-res-360-value="fixed" data-animate-sbs-opts-res-360="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-16,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':0,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':3300},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':900,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':0,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0}]" data-field-top-res-640-value="270" data-field-left-res-640-value="113" data-field-height-res-640-value="448">
+SRC: https://static.tildacdn.com/tild3533-3437-4434-a637-303339313735/2_1.webp
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+  data-animate-sbs-opts-res-360="[{'
+============================================================
+ID 1754525106997
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754525106997 ' data-elem-id='1754525106997' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="448" data-field-width-value="412" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':1600,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':800},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':1000,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':0,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0}]" data-field-filewidth-value="1657" data-field-fileheight-value="1801" data-field-lazyoff-value="y" data-field-widthmode-value="fixed" data-field-heightmode-value="hug" data-field-top-res-360-value="198" data-field-left-res-360-value="60" data-field-height-res-360-value="261" data-field-width-res-360-value="240" data-field-widthmode-res-360-value="fixed" data-animate-sbs-opts-res-360="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':1600,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':800},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':1000,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':0,'ro':0,'ti':200,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':0}]" data-field-top-res-640-value="270" data-field-left-res-640-value="113" data-field-height-res-640-value="448">
+SRC: https://static.tildacdn.com/tild3537-3861-4632-b766-373335343635/1_1.webp
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+  data-animate-sbs-opts-res-360="[{'
+============================================================
+ID 1754533457046
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754533457046 ' data-elem-id='1754533457046' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="448" data-field-width-value="412" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-55,'sx':1.24,'sy':1.24,'op':1,'ro':0,'ti':1600,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':800}]" data-field-filewidth-value="1657" data-field-fileheight-value="1801" data-field-lazyoff-value="y" data-field-widthmode-value="fixed" data-field-heightmode-value="hug" data-field-top-res-360-value="198" data-field-left-res-360-value="60" data-field-height-res-360-value="261" data-field-width-res-360-value="240" data-field-widthmode-res-360-value="fixed" data-animate-sbs-opts-res-360="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-16,'sx':1.1,'sy':1.1,'op':1,'ro':0,'ti':1600,'ea':'cubic-bezier(0.76, 0, 0.24, 1)','dt':800}]" data-field-top-res-640-value="270" data-field-left-res-640-value="113" data-field-height-res-640-value="448">
+SRC: https://static.tildacdn.com/tild3737-3465-4863-b037-646439306661/derevo.webp
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+  data-animate-sbs-opts-res-360="[{'
+============================================================
+ID 1754525657471
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754525657471 ' data-elem-id='1754525657471' data-elem-type='shape' data-field-top-value="121" data-field-left-value="266" data-field-height-value="518" data-field-width-value="240" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':-170,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':1000,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':600},{'mx':-170,'my':0,'sx':0,'sy':0,'op':0,'ro':0,'ti':10,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':0}]" data-field-heightmode-value="fixed" data-field-top-res-360-value="110" data-field-left-res-360-value="-4" data-field-height-res-360-value="458" data-field-width-res-360-value="120" data-field-widthmode-res-360-value="fixed" data-field-top-res-640-value="270" data-field-left-res-640-value="-14">
+SRC: none
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+============================================================
+ID 1754525692626
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754525692626 ' data-elem-id='1754525692626' data-elem-type='shape' data-field-top-value="121" data-field-left-value="694" data-field-height-value="518" data-field-width-value="240" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':170,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':1000,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':600},{'mx':170,'my':0,'sx':0,'sy':0,'op':0,'ro':0,'ti':10,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':0}]" data-field-heightmode-value="fixed" data-field-top-res-360-value="110" data-field-left-res-360-value="244" data-field-height-res-360-value="458" data-field-width-res-360-value="120" data-field-widthmode-res-360-value="fixed" data-field-top-res-640-value="270" data-field-left-res-640-value="414">
+SRC: none
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+============================================================
+ID 1754525697801
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754525697801 ' data-elem-id='1754525697801' data-elem-type='shape' data-field-top-value="121" data-field-left-value="450" data-field-height-value="164" data-field-width-value="300" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':-230,'sx':1,'sy':1,'op':1,'ro':0,'ti':1000,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':600},{'mx':0,'my':-230,'sx':0,'sy':0,'op':0,'ro':0,'ti':10,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':0}]" data-field-widthmode-value="fixed" data-field-heightmode-value="fixed" data-field-top-res-360-value="130" data-field-left-res-360-value="50" data-field-top-res-640-value="270" data-field-left-res-640-value="170">
+SRC: none
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+============================================================
+ID 1754525709139
+TAG: <div class='t396__elem tn-elem tn-elem__11888504761754525709139 ' data-elem-id='1754525709139' data-elem-type='shape' data-field-top-value="475" data-field-left-value="450" data-field-height-value="164" data-field-width-value="300" data-field-axisy-value="top" data-field-axisx-value="left" data-field-container-value="grid" data-field-topunits-value="px" data-field-leftunits-value="px" data-field-heightunits-value="px" data-field-widthunits-value="px" data-animate-mobile="y" data-animate-sbs-event="blockintoview" data-animate-sbs-trg="1" data-animate-sbs-trgofst="0" data-animate-sbs-opts="[{'mx':0,'my':0,'sx':1,'sy':1,'op':1,'ro':0,'ti':0,'ea':'0','dt':0},{'mx':0,'my':230,'sx':1,'sy':1,'op':1,'ro':0,'ti':1000,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':600},{'mx':0,'my':230,'sx':0,'sy':0,'op':0,'ro':0,'ti':10,'ea':'cubic-bezier(0, 0, 1, 0.17)','dt':0}]" data-field-widthmode-value="fixed" data-field-heightmode-value="fixed" data-field-top-res-360-value="404" data-field-left-res-360-value="50" data-field-top-res-640-value="624" data-field-left-res-640-value="170">
+SRC: none
+  data-animate-mobile="y"
+  data-animate-sbs-event="blockintoview"
+  data-animate-sbs-trg="1"
+  data-animate-sbs-trgofst="0"
+  data-animate-sbs-opts="[{'
+
+HEADLINE INNER HTML:
+<span data-replace-key='TZ'>регистрация товарного знака и&nbsp;логотипа<br />под ключ</span>
+
+SCRIPT HITS:
+
+cursor occurrences in hero css: 0
+onclick in hero html: 0
+<a tags in hero: 1
+class-for-1754533551002: <div class='t396__elem tn-elem tn-elem__11888504761754533551002 t396__elem--anim-hidden' data-elem-id='1754533551002' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data
+class-for-1754533545859: <div class='t396__elem tn-elem tn-elem__11888504761754533545859 t396__elem--anim-hidden' data-elem-id='1754533545859' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data
+class-for-1754533539903: <div class='t396__elem tn-elem tn-elem__11888504761754533539903 t396__elem--anim-hidden' data-elem-id='1754533539903' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data
+class-for-1754525106997: <div class='t396__elem tn-elem tn-elem__11888504761754525106997 ' data-elem-id='1754525106997' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="44
+class-for-1754533457046: <div class='t396__elem tn-elem tn-elem__11888504761754533457046 ' data-elem-id='1754533457046' data-elem-type='image' data-field-top-value="121" data-field-left-value="393" data-field-height-value="44

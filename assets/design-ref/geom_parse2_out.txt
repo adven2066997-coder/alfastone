@@ -1,0 +1,20 @@
+﻿1188850476 count 230 id=rec 1 id='rec 0
+1188836236 count 200 id=rec 1 id='rec 0
+1188975086 count 253 id=rec 1 id='rec 0
+
+===== rec1188836236 block_len=49605 =====
+elems 0
+wrote rec1188836236_elems.txt
+
+===== rec1188850476 block_len=70502 =====
+elems 0
+wrote rec1188850476_elems.txt
+
+===== rec1188975086 block_len=84393 =====
+elems 0
+wrote rec1188975086_elems.txt
+
+sheet1 len 34615
+has space after rec? False
+no space? False
+sculpture id idx -1

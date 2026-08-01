@@ -1,0 +1,14 @@
+﻿idx 86752
+id="rec1188850476" class="r t-rec uc-hero" style=" " data-animationappear="off" data-record-type="396"> <!-- T396 --> <style>#rec1188850476 .t396__artboard {height:857px;background-color:#e6e3e0;}#rec1188850476 .t396__filter {height:857px;}#rec1188850476 .t396__carrier{height:857px;background-position:center center;background-attachment:scroll;background-size:cover;background-repeat:no-repeat;}@media screen and (max-width:1199px) {#rec1188850476 .t396__artboard,#rec1188850476 .t396__filter,#rec1188850476 .t396__carrier {height:1003px;}#rec1188850476 .t396__filter {}#rec1188850476 .t396__carrier {background-attachment:scroll;}}@media screen and (max-width:639px) {#rec1188850476 .t396__artboard,#rec1188850476 .t396__filter,#rec1188850476 .t396__carrier {height:861px;}#rec1188850476 .t396__filter {}#rec1188850476 .t396__carrier {background-attachment:scroll;}}#rec1188850476 .tn-elem[data-elem-id="1754533551002"]{z-index:3;top:121px;;left:calc(50% - 600px + 393px);;width:412px;height:auto;}#rec1188850476 .tn-elem.t396__elem--anim-hidden[data-elem-id="1754533551002"]{opacity:0;}#rec1188850476 .tn-elem[data-elem-id="1754533551002"] .tn-atom{border-radius:0px 0px 0px 0px;background-position:center center;border-width:var(--t396-borderwidth,0);border-style:var(--t396-borderstyle,solid);border-color:var(--t396-bordercolor,transparent);transition:background-color var(--t396-speedhover,0s) ease-in-out,color var(--t396-speedhover,0s) ease-in-out,border-color var(--t396-speedhover,0s) eas
+1754525106997 count 9
+1753709918241 count 9
+tn-elem count 8769
+data-elem-id count 7856
+
+sculpture context:
+d="1754533539903"]{display:table;top:270px;;left:calc(50% - 320px + 113px);;height:auto;}}@media screen and (max-width:639px){#rec1188850476 .tn-elem[data-elem-id="1754533539903"]{display:table;top:198px;;left:calc(50% - 180px + 60px);;width:240px;height:auto;}}#rec1188850476 .tn-elem[data-elem-id="1754525106997"]{z-index:3;top:121px;;left:calc(50% - 600px + 393px);;width:412px;height:auto;}#rec1188850476 .tn-elem.t396__elem--anim-hidden[data-elem-id="1754525106997"]{opacity:0;}#rec1188850476 .tn-elem[data-elem-id="1754525106997"] .tn-atom{border-radius:0px 0px 0px 0px;background-position:center center;border-width:var(--t396-borderwidth,0);border-style:var(--t396-borderstyle,solid);border-color:var(--t396-bordercolor,transparent);transition:background-color var(--t396-speedhover,0s) ease-
+FOUND in graviton-home.html len 3213020
+FOUND in hero_sbs_detail.txt len 17745
+FOUND in hero_sbs_parsed.md len 8251
+FOUND in hero_sculpture_extract.txt len 93560
+FOUND in HERO_SCULPTURE_FINDINGS.md len 18845

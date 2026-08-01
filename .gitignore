@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini
+_preview_port.txt
+_parse_hero_css_out.txt
+.vscode/
+.idea/

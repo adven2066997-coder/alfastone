@@ -1,0 +1,17 @@
+{
+  "fonts": [
+    "HelveticaNeue",
+    "Montserrat",
+    "tfutura"
+  ],
+  "palette_hint": {
+    "bg_warm_gray": "#f0edeb",
+    "bg_cool_gray": "#bcc7cf",
+    "muted": "#95a3ad",
+    "stone": "#cecdca",
+    "text": "#000000",
+    "accent": "#f49e50",
+    "accent2": "#ef8354",
+    "white_glass": "rgba(255,255,255,0.3-0.7)"
+  }
+}
